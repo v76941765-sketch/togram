@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="chat-page">
+    <div class="app-container">
+        <aside class="sidebar">
+            <header class="sidebar-header">
+                <div class="user-info">
+                    <span id="current-user-email">Загрузка...</span>
+                </div>
+                <button id="logout-btn">Выйти</button>
+            </header>
+            <div class="search-bar">
+                <input type="text" placeholder="Поиск (пока не работает)">
+            </div>
+            <div class="chat-list" id="chat-list">
+                <!-- Сюда будут добавляться игроки -->
+                <div class="chat-item active">
+                    <div class="chat-avatar">O</div>
+                    <div class="chat-info">
+                        <div class="chat-name">Общий чат</div>
+                        <div class="chat-last-msg">Добро пожаловать!</div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <main class="chat-window">
+            <header class="chat-header">
+                <div class="chat-title">Общий чат</div>
+            </header>
+            <div class="messages-container" id="messages">
+                <!-- Сообщения будут здесь -->
+            </div>
+            <footer class="message-input">
+                <form id="send-form">
+                    <input type="text" id="msg-input" placeholder="Напишите сообщение..." autocomplete="off">
+                    <button type="submit">Отправить</button>
+                </form>
+            </footer>
+        </main>
+    </div>
+
+    <script type="module" src="js/chat.js"></script>
+</body>
+</html>
